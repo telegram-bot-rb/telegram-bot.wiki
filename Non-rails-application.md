@@ -19,6 +19,7 @@ logger = Logger.new(STDOUT)
 poller = Telegram::Bot::UpdatesPoller.new(bot, WebhooksController, logger: logger)
 poller.start
 
+# OR
 # rack-app. Better use some router and mount on some secret endpoint.
 run Telegram::Bot::Middleware.new(bot, WebhooksController)
 ```
