@@ -24,10 +24,9 @@ poller.start
 run Telegram::Bot::Middleware.new(bot, WebhooksController)
 ```
 
-#### Note about using Rails by default
+#### Note about considering Rails
 
-I thought about creating similar boilerplate for non-Rails application,
-but here are some advantages of Rails:
+Here are some advantages of Rails:
 
 - First of all is hot reload.
 - Bootstrap system with configuration files and initializers.
