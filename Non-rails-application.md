@@ -33,7 +33,7 @@ but here are some advantages of Rails:
 - Bootstrap system with configuration files and initializers.
 - Autoloading classes.
 - A lot of tools and integrations.
-- And a lot more.
+- And much more.
 
 While the only disadvantage I see is that it may be to fat by default.
 However this is not critical: middleware stack can be simply cleared from unused items,
