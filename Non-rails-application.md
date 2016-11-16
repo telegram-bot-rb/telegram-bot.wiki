@@ -31,7 +31,7 @@ but here are some advantages of Rails:
 
 - First of all is hot reload.
 - Bootstrap system with configuration files and initializers.
-- Atoloading classes.
+- Autoloading classes.
 - A lot of tools and integrations.
 - And a lot more.
 
