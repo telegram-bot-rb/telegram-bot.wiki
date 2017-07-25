@@ -7,6 +7,7 @@ Welcome to the telegram-bot wiki!
 
 ## Coocbook
 
+* [Basic workarounds](https://github.com/telegram-bot-rb/telegram-bot/wiki/Basic-workarounds)
 * [Multiple controllers for single bot](https://github.com/telegram-bot-rb/telegram-bot/wiki/Multiple-controllers-for-single-bot)
 
   To not mess private/group chats logic together, for example.
