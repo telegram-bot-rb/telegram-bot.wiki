@@ -33,7 +33,7 @@ class TelegramWebhooksController
 end
 ```
 
-Other approach is to define separate router module with `.dispatch` method:
+Other approach is to define separate router module with `.dispatch` method and use this module as usual bot controller.
 
 ```ruby
 module TelegramWebhooksRouter
@@ -46,6 +46,11 @@ module TelegramWebhooksRouter
       TelegramPrivateChatController.dispatch(bot, update)
     end
   end
+end
+
+# routes.rb
+Rails.application.routes.draw do
+  telegram_webhooks TelegramWebhooksRouter
 end
 ```
 
