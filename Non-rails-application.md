@@ -3,14 +3,13 @@
 ```ruby
 require 'telegram/bot'
 
-TOKEN = 'secret:token'
-
 class WebhooksController < Telegram::Bot::UpdatesController
   def start(*)
     respond_with :message, text: 'Hello!'
   end
 end
 
+TOKEN = 'secret:token'
 bot = Telegram::Bot::Client.new(TOKEN)
 
 # poller-mode
