@@ -11,4 +11,5 @@ Welcome to the telegram-bot wiki!
 * [Multiple controllers for single bot](https://github.com/telegram-bot-rb/telegram-bot/wiki/Multiple-controllers-for-single-bot)
 
   To not mess private/group chats logic together, for example.
+* [Multiple session objects](https://github.com/telegram-bot-rb/telegram-bot/wiki/Multiple-session-objects)
 * [Deployment](https://github.com/telegram-bot-rb/telegram-bot/wiki/Deployment)
