@@ -1,5 +1,3 @@
-# Sample non-rails application
-
 ```ruby
 require 'telegram/bot'
 
