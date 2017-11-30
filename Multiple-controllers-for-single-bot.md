@@ -33,6 +33,12 @@ class TelegramWebhooksController
 end
 ```
 
+Note that `GroupChatController` is not inherited from `TelegramWebhooksController`. To use inheritance, prepend `.dispatch` with this lines to prevent call loop:
+
+```ruby
+return super if self != TelegramWebhooksController
+```
+
 Other approach is to define separate router module with `.dispatch` method and use this module as usual bot controller.
 
 ```ruby
