@@ -54,4 +54,4 @@ Rails.application.routes.draw do
 end
 ```
 
-If you want to have access to session or other controller methods, you can override `#dispatch` method.
+If you want to have access to session or other controller methods, you can override `#dispatch` instance-method instead of class-level one.
