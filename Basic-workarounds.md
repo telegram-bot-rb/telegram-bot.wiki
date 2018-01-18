@@ -26,7 +26,7 @@ def edit_message(type, params = {})
 end
 
 # Telegram responds with error, if you edit message and new content
-# is same to current. This modules ignores this errors.
+# is same to current. This patch make it ignore this errors.
 def edit_message(type, params = {})
   super
 rescue Telegram::Bot::Error => e
