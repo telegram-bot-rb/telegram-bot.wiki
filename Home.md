@@ -7,7 +7,7 @@ Welcome to the telegram-bot wiki!
 * [Rails routes in details](https://github.com/telegram-bot-rb/telegram-bot/wiki/Routes-helpers-in-details)
 * [Bots built with telegram-bot gem](https://github.com/telegram-bot-rb/telegram-bot/wiki/Bots-built-with-telegram-bot-gem)
 
-## Coocbook
+## Cookbook
 
 * [Basic workarounds](https://github.com/telegram-bot-rb/telegram-bot/wiki/Basic-workarounds)
 * [Multiple controllers for single bot](https://github.com/telegram-bot-rb/telegram-bot/wiki/Multiple-controllers-for-single-bot)
