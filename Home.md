@@ -4,7 +4,6 @@ Welcome to the telegram-bot wiki!
 
 * [Rails application](https://github.com/telegram-bot-rb/telegram_bot_app)
 * [Not-rails application](https://github.com/telegram-bot-rb/telegram-bot/wiki/Not-rails-application)
-* [Rails routes in details](https://github.com/telegram-bot-rb/telegram-bot/wiki/Routes-helpers-in-details)
 * [Bots built with telegram-bot gem](https://github.com/telegram-bot-rb/telegram-bot/wiki/Bots-built-with-telegram-bot-gem)
 
 ## Cookbook
