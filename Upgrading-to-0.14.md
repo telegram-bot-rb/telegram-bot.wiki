@@ -1,5 +1,7 @@
 Gem's API getting more stable with every minor update and I expect next version be a major release. However there was some issues that had to be addressed before first major release. So 0.14 version goes with some breaking changes. This update is going to make bots more secure and source-code more consistent, trying to keep code clean and simple - this is what we like Ruby for.
 
+See [upgrade commit](https://github.com/telegram-bot-rb/telegram_bot_app/commit/9fdf82749accf23866ed2ecbc05d0a04a41bd339) in example app.
+
 ## Commands now use bang-methods as action names
 
 Please see [#85](https://github.com/telegram-bot-rb/telegram-bot/pull/85) for rationale and discussion.
