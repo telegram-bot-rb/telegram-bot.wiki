@@ -18,7 +18,7 @@ class TelegramWebhooksController < Telegram::Bot::UpdatesController
     end
   end
 
-  def start(*)
+  def start!(*)
     respond_with :message, text: 'Hi user!'
   end
 end
@@ -26,7 +26,7 @@ end
 # app/controllers/telegram_webhooks_controller/group_chat_controller.rb
 class TelegramWebhooksController
   class GroupChatController < Telegram::Bot::UpdatesController
-    def start(*)
+    def start!(*)
       respond_with :message, text: 'Hi group!'
     end
   end
