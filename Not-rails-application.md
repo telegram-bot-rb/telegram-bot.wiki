@@ -2,7 +2,7 @@
 require 'telegram/bot'
 
 class WebhooksController < Telegram::Bot::UpdatesController
-  def start(*)
+  def start!(*)
     respond_with :message, text: 'Hello!'
   end
 end
