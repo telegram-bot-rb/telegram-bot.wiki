@@ -17,24 +17,28 @@ poller = Telegram::Bot::UpdatesPoller.new(bot, WebhooksController, logger: logge
 poller.start
 
 # OR
-# rack-app. Better use some router and mount on some secret endpoint.
-run Telegram::Bot::Middleware.new(bot, WebhooksController)
+# rack-app for webhook mode. See https://rack.github.io/ for details.
+# Make sure to run `set_webhook` passing valid url.
+map "/#{TOKEN}" do
+  run Telegram::Bot::Middleware.new(bot, WebhooksController)
+end
 ```
 
-#### Note about considering Rails
+#### Considering Rails
 
 Here are some advantages of Rails:
 
-- First of all is hot reload.
+- First of all is hot code reload.
 - Bootstrap system with configuration files and initializers.
 - Autoloading classes.
 - A lot of tools and integrations.
 - And much more.
 
-While the only disadvantage I see is that it may be to fat by default.
+While the only disadvantage I see is that it may be too "heavy" by default.
 However this is not critical: middleware stack can be simply cleared from unused items,
 and unused railties can be simply removed.
+Poller-mode is not affected by rails at all (except insignificantly longer start time).
 
-I you still think that using Rails is an overkill for simple bot app,
-for the last resort you can just use custom `config.ru` with
-little stack for production.
+If you still think that using Rails is an overkill for simple bot app,
+for the last resort you can use custom `config.ru` with
+little stack for production while using rails in development.
