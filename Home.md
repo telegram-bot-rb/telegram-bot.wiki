@@ -15,3 +15,4 @@ Welcome to the telegram-bot wiki!
 * [Multiple session objects](https://github.com/telegram-bot-rb/telegram-bot/wiki/Multiple-session-objects)
 * [Deployment](https://github.com/telegram-bot-rb/telegram-bot/wiki/Deployment)
 * [Deploy using poller-mode and `daemons` gem](https://github.com/telegram-bot-rb/telegram-bot/wiki/Deploy-using-%60daemons%60-gem)
+* [Using proxy](https://github.com/telegram-bot-rb/telegram-bot/wiki/Using-proxy)
