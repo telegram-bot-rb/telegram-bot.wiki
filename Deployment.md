@@ -18,7 +18,7 @@ Cons:
   ```
 - Deploy as usual Rails app.
 - Run `rake telegram:bot:set_webhook RAILS_ENV=production` to update webhook url for all configured bots.
-Self-signed certificate can be provided with `CERT=path/to/cert`.
+Self-signed certificate can be provided with `CERT=path/to/cert.pem`.
 - Re-run this rake task each time domain, bot token or self-signed sertificate changes.
 
 ### Not rails application
