@@ -44,3 +44,14 @@ rescue Telegram::Bot::Error => e
   logger.info { "Ignoring telegram error: #{e.message}" }
 end
 ```
+
+## Setting a caption for a media group
+
+See [#208](https://github.com/telegram-bot-rb/telegram-bot/issues/208)
+
+```ruby
+def set_media_group_caption(group, caption)
+  group.first&.[]=(:caption, caption)
+  group
+end
+```
