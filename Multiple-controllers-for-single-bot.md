@@ -6,12 +6,12 @@ class TelegramWebhooksController < Telegram::Bot::UpdatesController
 
   class << self
     # Use GroupChatController for group chats.
-    def dispatch(bot, update)
+    def dispatch(bot, update, webhook_request = nil)
       message = update['message'] || update['channel_post'] ||
         update.dig('callback_query', 'message')
       chat_type = message && message.dig('chat', 'type')
       if chat_type && chat_type != 'private'
-        GroupChatController.dispatch(bot, update)
+        GroupChatController.dispatch(bot, update, webhook_request)
       else
         super
       end
@@ -45,11 +45,11 @@ Other approach is to define separate router module with `.dispatch` method and u
 module TelegramWebhooksRouter
   module_function
 
-  def dispatch(bot, update)
+  def dispatch(bot, update, webhook_request = nil)
     if something
-      TelegramGroupChatController.dispatch(bot, update)
+      TelegramGroupChatController.dispatch(bot, update, webhook_request)
     else
-      TelegramPrivateChatController.dispatch(bot, update)
+      TelegramPrivateChatController.dispatch(bot, update, webhook_request)
     end
   end
 end
